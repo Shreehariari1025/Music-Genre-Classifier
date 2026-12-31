@@ -1,0 +1,62 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Dataset
+/Data/
+/genres_original/
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Audio files
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ogg
+*.m4a
+
+# Root-level trained models
+/*.joblib
+/*.h5
+/*.pkl
+
+# Local development files
+/help.txt
+*_for_me.py
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+/app/logistic_regression_model.joblib
+/app/music_genre_cnn.h5
+/app/svm_model.joblib

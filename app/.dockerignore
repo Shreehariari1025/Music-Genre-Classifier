@@ -1,0 +1,61 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Testing files
+test/
+tests/
+test_*.py
+*_test.py
+.pytest_cache/
+
+# Unused machine learning models
+logistic_regression_model.joblib
+svm_model.joblib
+music_genre_cnn.h5
+
+# Audio files
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ogg
+*.m4a
+
+# Dataset and archives
+*.csv
+*.zip
+*.tar
+*.gz
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Git files
+.git/
+.gitignore
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
